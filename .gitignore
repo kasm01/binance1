@@ -156,3 +156,17 @@ research/short/results/
 research/short/models/
 research/short/models_v5_shadow/
 research/short/backups/
+
+# V5.10 research pause: local state and secret-bearing legacy envs
+.envy
+.envy.*
+.runtime_secrets.env
+**/.env
+**/.env.*
+run/ops/
+run/shadow/
+run/signal_center/
+*.before_*
+*.pause-tmp
+research/results/
+research/short/models_v6_shadow/

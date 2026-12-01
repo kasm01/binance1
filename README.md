@@ -88,3 +88,7 @@ binance1-pro/
     ├── trades.log
     ├── errors.log
     └── system.log
+
+## Research checkpoint — 2026-12-01 (V5.10)
+
+SHORT is disarmed. See [shared research configuration](config/research_checkpoint_v1.json) and [pinned shared LONG/SHORT research code and reports](https://github.com/kasm01/binance1-pro/tree/f1480a914513617d8a29b3eb60a32047a894ad9a/research/checkpoints/20261201_v510). Legacy SHORT production is not connected to these experimental exits. The local .env is not versioned; the sanitized partial legacy settings are in config/paused_runtime.env.example. Secret-bearing legacy .envy was removed from the tracked tree; existing history may still contain credentials, so rotate affected credentials and review history separately. Do not re-arm until out-of-sample and risk lifecycle validation pass.

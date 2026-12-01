@@ -1,0 +1,10 @@
+{
+  "checkpoint": "2026-12-01-v5.10",
+  "canonical_repository": "https://github.com/kasm01/binance1-pro",
+  "commit": "f1480a914513617d8a29b3eb60a32047a894ad9a",
+  "config_path": "config/research_checkpoint_v1.json",
+  "config_sha256": "457a5543e063c6f2e4e197c065b6e9dbcb06a021c5d11739fd56b1ae57b44591",
+  "report_path": "research/checkpoints/20261201_v510",
+  "order_authorized": false,
+  "mode": "RESEARCH_PAUSED"
+}

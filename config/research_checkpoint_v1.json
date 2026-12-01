@@ -1,0 +1,254 @@
+{
+  "schema": "binance1.research_checkpoint.v1",
+  "checkpoint": "2026-12-01-v5.10",
+  "mode": "RESEARCH_PAUSED",
+  "production_authorized": false,
+  "order_authorized": false,
+  "telegram_ready": false,
+  "directions": [
+    "LONG",
+    "SHORT"
+  ],
+  "canonical_research_repo": "kasm01/binance1-pro",
+  "symbols": [
+    "PIEVERSEUSDT",
+    "ARIAUSDT",
+    "ELSAUSDT",
+    "PROMUSDT",
+    "VVVUSDT",
+    "INJUSDT",
+    "PHAROSUSDT",
+    "AKEUSDT",
+    "QNTUSDT",
+    "CAPUSDT"
+  ],
+  "risk": {
+    "synthetic_initial_usdt": 2000,
+    "leverage": 2,
+    "max_long": 4,
+    "max_short": 4,
+    "max_total": 8,
+    "max_per_symbol": 1,
+    "daily_position_target_max": 50,
+    "daily_hard_cap": false,
+    "live_trading_enabled": false
+  },
+  "entry": {
+    "context_closed_1m_bars": 61,
+    "direction_preparation_minutes": 45,
+    "decision_interval": "3m (legacy goal)",
+    "confirmation_interval": "1m",
+    "context_intervals": [
+      "3m",
+      "5m",
+      "15m"
+    ],
+    "sniper_reference": "BASE",
+    "sniper_variants": {
+      "BASE": {
+        "ret_pct": 0.1,
+        "cuts_seconds": [
+          5,
+          10,
+          15,
+          20,
+          30,
+          36
+        ]
+      },
+      "FAST": {
+        "ret_pct": 0.1,
+        "cuts_seconds": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          15,
+          20,
+          30,
+          36
+        ]
+      },
+      "EARLY075": {
+        "ret_pct": 0.075,
+        "cuts_seconds": [
+          1,
+          2,
+          3,
+          5,
+          10,
+          15,
+          20,
+          30,
+          36
+        ]
+      }
+    },
+    "flow_min": 0.2,
+    "body_min": 0.15,
+    "retrace_max": 0.5,
+    "quality_min": 0.52,
+    "quantiles": [
+      0.992,
+      0.995,
+      0.997
+    ],
+    "frozen_roi_thresholds": {
+      "SHORT_1_0.992": -0.12020866571909752,
+      "SHORT_1_0.995": -0.10669085804517843,
+      "SHORT_1_0.997": -0.09479829681501137,
+      "LONG_-1_0.992": -0.11638971933083037,
+      "LONG_-1_0.995": -0.10226277677322185,
+      "LONG_-1_0.997": -0.09508250671825716,
+      "SHORT_-1_0.992": -0.08635649064059245,
+      "SHORT_-1_0.995": -0.07208699532116478,
+      "SHORT_-1_0.997": -0.04461087294651759,
+      "LONG_1_0.992": -0.10414814484960136,
+      "LONG_1_0.995": -0.07607909466869175,
+      "LONG_1_0.997": -0.03855716682507421
+    },
+    "model": "scalp_full_reference_v1 P2; ranking proxy not validated for latest exits"
+  },
+  "exit": {
+    "status": "experimental_not_validated",
+    "stop_gross_roi_pct": 0.75,
+    "fixed_tp_reference_gross_roi_pct": 0.35,
+    "fixed_tp_active_in_trailing_profiles": false,
+    "force_close_seconds": null,
+    "research_observation_seconds": 1800,
+    "observation_end_is_censored": true,
+    "trailing_profiles": {
+      "BALANCED": [
+        {
+          "arm_gross_roi_pct": 0.4,
+          "giveback_roi_percentage_points": 0.07
+        },
+        {
+          "arm_gross_roi_pct": 0.5,
+          "giveback_roi_percentage_points": 0.1
+        },
+        {
+          "arm_gross_roi_pct": 0.7,
+          "giveback_roi_percentage_points": 0.12
+        },
+        {
+          "arm_gross_roi_pct": 0.95,
+          "giveback_roi_percentage_points": 0.15
+        },
+        {
+          "arm_gross_roi_pct": 1.2,
+          "giveback_roi_percentage_points": 0.15
+        },
+        {
+          "arm_gross_roi_pct": 1.65,
+          "giveback_roi_percentage_points": 0.2
+        },
+        {
+          "arm_gross_roi_pct": 2.0,
+          "giveback_roi_percentage_points": 0.2
+        },
+        {
+          "arm_gross_roi_pct": 2.5,
+          "giveback_roi_percentage_points": 0.2
+        }
+      ],
+      "EARLY": [
+        {
+          "arm_gross_roi_pct": 0.22,
+          "giveback_roi_percentage_points": 0.07
+        },
+        {
+          "arm_gross_roi_pct": 0.35,
+          "giveback_roi_percentage_points": 0.08
+        },
+        {
+          "arm_gross_roi_pct": 0.45,
+          "giveback_roi_percentage_points": 0.1
+        },
+        {
+          "arm_gross_roi_pct": 0.6,
+          "giveback_roi_percentage_points": 0.1
+        },
+        {
+          "arm_gross_roi_pct": 0.95,
+          "giveback_roi_percentage_points": 0.15
+        },
+        {
+          "arm_gross_roi_pct": 1.2,
+          "giveback_roi_percentage_points": 0.15
+        },
+        {
+          "arm_gross_roi_pct": 1.65,
+          "giveback_roi_percentage_points": 0.2
+        },
+        {
+          "arm_gross_roi_pct": 2.0,
+          "giveback_roi_percentage_points": 0.2
+        },
+        {
+          "arm_gross_roi_pct": 2.5,
+          "giveback_roi_percentage_points": 0.2
+        }
+      ],
+      "WIDER": [
+        {
+          "arm_gross_roi_pct": 0.5,
+          "giveback_roi_percentage_points": 0.12
+        },
+        {
+          "arm_gross_roi_pct": 0.7,
+          "giveback_roi_percentage_points": 0.15
+        },
+        {
+          "arm_gross_roi_pct": 0.95,
+          "giveback_roi_percentage_points": 0.18
+        },
+        {
+          "arm_gross_roi_pct": 1.2,
+          "giveback_roi_percentage_points": 0.2
+        },
+        {
+          "arm_gross_roi_pct": 1.65,
+          "giveback_roi_percentage_points": 0.2
+        },
+        {
+          "arm_gross_roi_pct": 2.0,
+          "giveback_roi_percentage_points": 0.25
+        },
+        {
+          "arm_gross_roi_pct": 2.5,
+          "giveback_roi_percentage_points": 0.25
+        }
+      ]
+    },
+    "lock_never_decreases": true,
+    "selected_production_profile": null
+  },
+  "execution_proxy": {
+    "roundtrip_cost_roi_pct": 0.28,
+    "stress_extra_roi_pct": 0.16,
+    "latency_ms": 250,
+    "tick_prints_not_executable_quotes": true
+  },
+  "known_blockers": [
+    "All nine fixed TP six-day variants negative",
+    "All four no-time exit comparisons negative",
+    "ROI models did not beat constant RMSE baseline",
+    "Expected value gate did not validate admission",
+    "No proven executable quote/depth and order lifecycle",
+    "Recovery measured retrospectively; stop-before-target chronology must be audited",
+    "No independent untouched validation of revised exits"
+  ],
+  "legacy_runtime_safety": {
+    "DRY_RUN": "1",
+    "ARMED": "0",
+    "LIVE_KILL_SWITCH": "1"
+  },
+  "evidence": {
+    "sixday_start_ms": 1794944400000,
+    "sixday_end_ms": 1795462800000,
+    "source_summary_sha256": "f7fb244f2f1ac5747f9f9ea0fbe6f7fa4b40b9c5d7c45a869404475bfd2522c8",
+    "balanced_summary_sha256": "5316811fa6a005529865318a2b2e99c9f8d46ac270082c08cb2f898ed659319d"
+  }
+}
